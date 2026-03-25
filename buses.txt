@@ -1,0 +1,4 @@
+B001,Kuala Lumpur,Penang,08:00 AM,35.5,40,40
+B002,Kuala Lumpur,Johor Bahru,09:00 AM,42.0,40,40
+B003,Kuala Lumpur,Ipoh,11:00 AM,25.0,40,40
+B004,Penang,Kuala Lumpur,02:00 PM,35.5,40,38
